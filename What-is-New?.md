@@ -1,0 +1,1 @@
+(sobre as novas funcionalidades e o para que foram criadas)
